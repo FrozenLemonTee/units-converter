@@ -1,0 +1,10 @@
+import {
+  "FrozenLemonTee/units-converter" @lib,
+  "TheWaWaR/clap",
+  "moonbitlang/core/env",
+  "moonbitlang/core/hashset",
+}
+
+options(
+  "is-main": true,
+)
