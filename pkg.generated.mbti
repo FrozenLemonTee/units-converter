@@ -1,0 +1,32 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "FrozenLemonTee/units-converter"
+
+import {
+  "FrozenLemonTee/LunarUnits/core/unit",
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn parse_format_style(String) -> @unit.FormatStyle?
+
+pub fn run_convert(String, String, format? : String) -> CliResult
+
+pub fn run_inspect(String, format? : String) -> CliResult
+
+pub fn run_parse(String, format? : String) -> CliResult
+
+pub fn run_parse_unit(String, format? : String) -> CliResult
+
+// Errors
+
+// Types and methods
+pub(all) enum CliResult {
+  Ok(String)
+  Err(String)
+} derive(Eq, @debug.Debug)
+pub impl Show for CliResult
+
+// Type aliases
+
+// Traits
+
