@@ -4,10 +4,7 @@
 
 `units-converter` is a small MoonBit CLI powered by
 [`FrozenLemonTee/LunarUnits`](https://github.com/FrozenLemonTee/LunarUnits).
-Its executable command is intended to be `uc`.
-
-This project only handles unit parsing, unit conversion and dimension
-compatibility checks. Formula calculation belongs in a separate CLI.
+It converts unit-bearing quantity expressions with the `uc` command.
 
 ## Usage
 

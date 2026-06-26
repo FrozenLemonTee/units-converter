@@ -4,9 +4,7 @@
 
 `units-converter` 是一个基于
 [`FrozenLemonTee/LunarUnits`](https://github.com/FrozenLemonTee/LunarUnits)
-的小型 MoonBit 单位换算 CLI。计划使用的可执行命令名是 `uc`。
-
-本项目只处理单位解析、单位换算和量纲兼容性检查。工程公式计算应放在独立的 CLI 项目中。
+的小型 MoonBit 单位换算 CLI，通过 `uc` 命令换算带单位的数量表达式。
 
 ## 用法
 
