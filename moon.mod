@@ -13,9 +13,9 @@ name = "FrozenLemonTee/units-converter"
 
 version = "0.1.0"
 
-readme = "README.mbt.md"
+readme = "README.md"
 
-repository = ""
+repository = "https://github.com/FrozenLemonTee/units-converter"
 
 license = "Apache-2.0"
 

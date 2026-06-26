@@ -1,5 +1,7 @@
 # units-converter
 
+**English** | [简体中文](README_zh.md)
+
 `units-converter` is a small MoonBit CLI powered by
 [`FrozenLemonTee/LunarUnits`](https://github.com/FrozenLemonTee/LunarUnits).
 Its executable command is intended to be `uc`.
