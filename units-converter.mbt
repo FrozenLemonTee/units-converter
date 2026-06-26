@@ -87,5 +87,14 @@ pub fn run_parse_unit(input : String, format? : String = "ascii") -> CliResult {
 ///|
 /// Looks up one unit symbol through the preset catalog.
 pub fn run_inspect(symbol : String, format? : String = "ascii") -> CliResult {
-  run_parse_unit(symbol, format~)
+  guard parse_format_style(format) is Some(style) else {
+    return Err("unknown output format: \{format}")
+  }
+  let catalog = @preset.all()
+  let unit = @parser.parse_unit(catalog, symbol) catch {
+    err => return Err("invalid unit expression `\{symbol}`: \{err}")
+  }
+  Ok(
+    "symbol: \{symbol}\nunit: \{@unit.format_unit_with(unit, style)}\ndimension: \{unit.dimension()}",
+  )
 }
